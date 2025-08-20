@@ -139,9 +139,15 @@ Public Class Form1
 
     Private Sub BtnSystemRestore_Click(sender As Object, e As EventArgs) Handles BtnSystemRestore.Click
         Try
-            RunSystemPropertiesProtection()
+            ' Launch the System Protection tab
+            Dim processStartInfo As New ProcessStartInfo("systempropertiesprotection.exe")
+            Process.Start(processStartInfo)
+
+            ' Inform the user about the next step
+            'MessageBox.Show("The System Protection window has opened. Please click the 'Create...' button to create a restore point.", "Instructions", MessageBoxButtons.OK, MessageBoxIcon.Information)
+
         Catch ex As Exception
-            MessageBox.Show("Error launching System Restore: " & ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            MessageBox.Show("Error launching System Protection: " & ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
     End Sub
 

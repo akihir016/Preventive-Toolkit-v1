@@ -32,6 +32,7 @@ Partial Class Form2
         btnWinTools = New Button()
         btnTroubleshoot = New Button()
         btnSpooler = New Button()
+        Button1 = New Button()
         gbMaintenance.SuspendLayout()
         gbRepair.SuspendLayout()
         SuspendLayout()
@@ -47,6 +48,7 @@ Partial Class Form2
         ' 
         ' gbMaintenance
         ' 
+        gbMaintenance.Controls.Add(Button1)
         gbMaintenance.Controls.Add(btnSecMain)
         gbMaintenance.Controls.Add(btnPowerOpt)
         gbMaintenance.Controls.Add(btnBatteryReport)
@@ -124,6 +126,15 @@ Partial Class Form2
         btnSpooler.Text = "Restart Print Spooler"
         btnSpooler.UseVisualStyleBackColor = True
         ' 
+        ' Button1
+        ' 
+        Button1.Location = New Point(8, 136)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(103, 28)
+        Button1.TabIndex = 3
+        Button1.Text = "License Backup"
+        Button1.UseVisualStyleBackColor = True
+        ' 
         ' Form2
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -148,4 +159,5 @@ Partial Class Form2
     Friend WithEvents btnWinTools As Button
     Friend WithEvents btnTroubleshoot As Button
     Friend WithEvents btnUserAcc As Button
+    Friend WithEvents Button1 As Button
 End Class

@@ -69,4 +69,13 @@ Public Class Form2
         End Try
     End Sub
 
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dim license As New WindowsLicenseInfo()
+        license.SaveToFile()
+
+        MessageBox.Show("License information saved successfully to the 'licenses' folder in the app directory.",
+                            "Saved", MessageBoxButtons.OK, MessageBoxIcon.Information)
+
+
+    End Sub
 End Class
