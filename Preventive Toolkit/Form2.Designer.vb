@@ -49,6 +49,7 @@ Partial Class Form2
         ' 
         ' gbMaintenance
         ' 
+        gbMaintenance.Controls.Add(Button2)
         gbMaintenance.Controls.Add(Button1)
         gbMaintenance.Controls.Add(btnSecMain)
         gbMaintenance.Controls.Add(btnPowerOpt)
@@ -62,7 +63,7 @@ Partial Class Form2
         ' 
         ' Button1
         ' 
-        Button1.Location = New Point(8, 136)
+        Button1.Location = New Point(8, 121)
         Button1.Name = "Button1"
         Button1.Size = New Size(103, 28)
         Button1.TabIndex = 3
@@ -71,7 +72,7 @@ Partial Class Form2
         ' 
         ' btnSecMain
         ' 
-        btnSecMain.Location = New Point(8, 85)
+        btnSecMain.Location = New Point(8, 76)
         btnSecMain.Name = "btnSecMain"
         btnSecMain.Size = New Size(103, 45)
         btnSecMain.TabIndex = 2
@@ -80,7 +81,7 @@ Partial Class Form2
         ' 
         ' btnPowerOpt
         ' 
-        btnPowerOpt.Location = New Point(8, 51)
+        btnPowerOpt.Location = New Point(8, 47)
         btnPowerOpt.Name = "btnPowerOpt"
         btnPowerOpt.Size = New Size(103, 28)
         btnPowerOpt.TabIndex = 1
@@ -89,7 +90,6 @@ Partial Class Form2
         ' 
         ' gbRepair
         ' 
-        gbRepair.Controls.Add(Button2)
         gbRepair.Controls.Add(btnUserAcc)
         gbRepair.Controls.Add(btnWinTools)
         gbRepair.Controls.Add(btnTroubleshoot)
@@ -103,9 +103,9 @@ Partial Class Form2
         ' 
         ' Button2
         ' 
-        Button2.Location = New Point(6, 153)
+        Button2.Location = New Point(8, 150)
         Button2.Name = "Button2"
-        Button2.Size = New Size(133, 30)
+        Button2.Size = New Size(103, 26)
         Button2.TabIndex = 4
         Button2.Text = "SFC Scan"
         Button2.UseVisualStyleBackColor = True
