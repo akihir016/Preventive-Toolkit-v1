@@ -25,6 +25,7 @@ Partial Class Form2
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form2))
         btnBatteryReport = New Button()
         gbMaintenance = New GroupBox()
+        Button1 = New Button()
         btnSecMain = New Button()
         btnPowerOpt = New Button()
         gbRepair = New GroupBox()
@@ -32,7 +33,7 @@ Partial Class Form2
         btnWinTools = New Button()
         btnTroubleshoot = New Button()
         btnSpooler = New Button()
-        Button1 = New Button()
+        Button2 = New Button()
         gbMaintenance.SuspendLayout()
         gbRepair.SuspendLayout()
         SuspendLayout()
@@ -59,6 +60,15 @@ Partial Class Form2
         gbMaintenance.TabStop = False
         gbMaintenance.Text = "Maintenance Tools"
         ' 
+        ' Button1
+        ' 
+        Button1.Location = New Point(8, 136)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(103, 28)
+        Button1.TabIndex = 3
+        Button1.Text = "License Backup"
+        Button1.UseVisualStyleBackColor = True
+        ' 
         ' btnSecMain
         ' 
         btnSecMain.Location = New Point(8, 85)
@@ -79,6 +89,7 @@ Partial Class Form2
         ' 
         ' gbRepair
         ' 
+        gbRepair.Controls.Add(Button2)
         gbRepair.Controls.Add(btnUserAcc)
         gbRepair.Controls.Add(btnWinTools)
         gbRepair.Controls.Add(btnTroubleshoot)
@@ -126,14 +137,14 @@ Partial Class Form2
         btnSpooler.Text = "Restart Print Spooler"
         btnSpooler.UseVisualStyleBackColor = True
         ' 
-        ' Button1
+        ' Button2
         ' 
-        Button1.Location = New Point(8, 136)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(103, 28)
-        Button1.TabIndex = 3
-        Button1.Text = "License Backup"
-        Button1.UseVisualStyleBackColor = True
+        Button2.Location = New Point(6, 153)
+        Button2.Name = "Button2"
+        Button2.Size = New Size(133, 30)
+        Button2.TabIndex = 4
+        Button2.Text = "SFC Scan"
+        Button2.UseVisualStyleBackColor = True
         ' 
         ' Form2
         ' 
@@ -160,4 +171,5 @@ Partial Class Form2
     Friend WithEvents btnTroubleshoot As Button
     Friend WithEvents btnUserAcc As Button
     Friend WithEvents Button1 As Button
+    Friend WithEvents Button2 As Button
 End Class
