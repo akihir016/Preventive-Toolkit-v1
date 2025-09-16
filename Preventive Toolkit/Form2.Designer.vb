@@ -29,11 +29,11 @@ Partial Class Form2
         btnSecMain = New Button()
         btnPowerOpt = New Button()
         gbRepair = New GroupBox()
+        Button2 = New Button()
         btnUserAcc = New Button()
         btnWinTools = New Button()
         btnTroubleshoot = New Button()
         btnSpooler = New Button()
-        Button2 = New Button()
         gbMaintenance.SuspendLayout()
         gbRepair.SuspendLayout()
         SuspendLayout()
@@ -101,6 +101,15 @@ Partial Class Form2
         gbRepair.TabStop = False
         gbRepair.Text = "Repair Tools"
         ' 
+        ' Button2
+        ' 
+        Button2.Location = New Point(6, 153)
+        Button2.Name = "Button2"
+        Button2.Size = New Size(133, 30)
+        Button2.TabIndex = 4
+        Button2.Text = "SFC Scan"
+        Button2.UseVisualStyleBackColor = True
+        ' 
         ' btnUserAcc
         ' 
         btnUserAcc.Location = New Point(6, 119)
@@ -136,15 +145,6 @@ Partial Class Form2
         btnSpooler.TabIndex = 0
         btnSpooler.Text = "Restart Print Spooler"
         btnSpooler.UseVisualStyleBackColor = True
-        ' 
-        ' Button2
-        ' 
-        Button2.Location = New Point(6, 153)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(133, 30)
-        Button2.TabIndex = 4
-        Button2.Text = "SFC Scan"
-        Button2.UseVisualStyleBackColor = True
         ' 
         ' Form2
         ' 
